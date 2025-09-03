@@ -1,4 +1,4 @@
-package com.turmas.helpdesk.domain.enums;
+package com.Igor.helpdesk.domain.enums;
 
 public enum Status {
 	ABERTO(0, "ROLE_ABERTO"),
@@ -9,8 +9,8 @@ public enum Status {
 		this.codigo = codigo;
 		this.descricao = descricao;
 	}
-	private Integer codigo;
-	private String descricao;
+	private final Integer codigo;
+	private final String descricao;
 	
 	public Integer getCodigo() {
 		return codigo;
@@ -28,7 +28,7 @@ public enum Status {
 				return x;
 			}
 		}
-		throw new IllegalArgumentException("Status invalido");
+		throw new IllegalArgumentException("Status invalido" + codigo);
 	}
 
 }

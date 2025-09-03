@@ -1,4 +1,4 @@
-package com.turmas.helpdesk.domain.enums;
+package com.Igor.helpdesk.domain.enums;
 
 public enum Prioridade {
 	BAIXA(0, "ROLE_BAIXA"),
@@ -9,8 +9,8 @@ public enum Prioridade {
 		this.codigo = codigo;
 		this.descricao = descricao;
 	}
-	private Integer codigo;
-	private String descricao;
+	private final Integer codigo;
+	private final String descricao;
 	
 	public Integer getCodigo() {
 		return codigo;
@@ -28,6 +28,6 @@ public enum Prioridade {
 				return x;
 			}
 		}
-		throw new IllegalArgumentException("Status invalido");
+		throw new IllegalArgumentException("Status invalido" + codigo);
 	}
 }
